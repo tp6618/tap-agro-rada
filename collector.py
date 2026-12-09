@@ -14,15 +14,19 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
 }
 
+# temp_zone: "+12C_HARDY" (Suran, Coconut, Mango) | "+7C_CHILL" (Okra, Chilli, Pomegranate) | "DRY_SPICE"
 HSN_PRODUCTS = [
-    {"hsn": "07099990", "name": "Fresh Okra (Lady Finger)", "india_keywords": ["ladies finger", "lady finger", "okra", "bhindi"], "dubai_keywords": ["bhendi", "bhindi", "okra", "ladies finger"], "dubai_box_kg": 4.0, "min_valid_aed_kg": 3.50, "bulk_factor": 1.0, "waste": 0.11, "extra_cost": 38.5, "sea_freight": 28.0, "air_freight": 88.0, "sea_kg": 7000, "min_margin": 18.0, "fallback_vashi": 36.0, "base_dubai_aed": 5.80, "demand": 85.0, "supply": 60.0},
-    {"hsn": "07149090", "name": "Elephant Foot Yam (Suran)", "india_keywords": ["elephant yam", "elephant foot yam", "suran", "yam"], "dubai_keywords": ["elephant yam", "suran", "yam"], "dubai_box_kg": 9.5, "min_valid_aed_kg": 2.40, "bulk_factor": 0.85, "waste": 0.05, "extra_cost": 21.0, "sea_freight": 16.0, "air_freight": 85.0, "sea_kg": 14000, "min_margin": 10.0, "fallback_vashi": 23.0, "base_dubai_aed": 2.95, "demand": 78.0, "supply": 66.0},
-    {"hsn": "07096010", "name": "Green Chillies (G4)", "india_keywords": ["green chilli", "chilli"], "dubai_keywords": ["green chilli", "chilli", "mirchi"], "dubai_box_kg": 3.8, "min_valid_aed_kg": 4.00, "bulk_factor": 0.85, "waste": 0.08, "extra_cost": 36.0, "sea_freight": 26.0, "air_freight": 88.0, "sea_kg": 7500, "min_margin": 16.0, "fallback_vashi": 68.0, "base_dubai_aed": 6.58, "demand": 89.0, "supply": 57.0},
-    {"hsn": "08045021", "name": "Alphonso Mango (Hapus)", "india_keywords": ["alphonso", "hapus"], "dubai_keywords": ["alphonso", "hapus"], "dubai_box_kg": 3.0, "min_valid_aed_kg": 9.00, "bulk_factor": 0.85, "waste": 0.08, "extra_cost": 45.0, "sea_freight": 30.0, "air_freight": 92.0, "sea_kg": 9000, "min_margin": 25.0, "fallback_vashi": 160.0, "base_dubai_aed": 14.00, "demand": 92.0, "supply": 55.0},
-    {"hsn": "08045026", "name": "Kesar Mango (Gujarat)", "india_keywords": ["kesar", "mango"], "dubai_keywords": ["kesar", "mango"], "dubai_box_kg": 3.5, "min_valid_aed_kg": 6.50, "bulk_factor": 0.85, "waste": 0.07, "extra_cost": 42.0, "sea_freight": 28.0, "air_freight": 90.0, "sea_kg": 10000, "min_margin": 20.0, "fallback_vashi": 95.0, "base_dubai_aed": 9.50, "demand": 90.0, "supply": 60.0},
-    {"hsn": "08045023", "name": "Banganapalli / Badami Mango", "india_keywords": ["banganapalli", "badami", "safeda"], "dubai_keywords": ["badami", "banganapalli", "mango"], "dubai_box_kg": 4.0, "min_valid_aed_kg": 4.50, "bulk_factor": 0.85, "waste": 0.06, "extra_cost": 38.0, "sea_freight": 26.0, "air_freight": 88.0, "sea_kg": 11000, "min_margin": 16.0, "fallback_vashi": 65.0, "base_dubai_aed": 6.50, "demand": 82.0, "supply": 66.0},
-    {"hsn": "08109010", "name": "Fresh Pomegranate (Bhagwa)", "india_keywords": ["pomegranate", "anar", "bhagwa"], "dubai_keywords": ["pomegranate", "anar"], "dubai_box_kg": 3.5, "min_valid_aed_kg": 5.50, "bulk_factor": 0.80, "waste": 0.06, "extra_cost": 36.0, "sea_freight": 26.0, "air_freight": 90.0, "sea_kg": 11000, "min_margin": 18.0, "fallback_vashi": 105.0, "base_dubai_aed": 8.50, "demand": 89.0, "supply": 61.0},
-    {"hsn": "08011910", "name": "Fresh Semi-Husked Coconut", "india_keywords": ["coconut", "nariyal"], "dubai_keywords": ["coconut"], "dubai_box_kg": 13.0, "min_valid_aed_kg": 2.40, "bulk_factor": 0.85, "waste": 0.02, "extra_cost": 14.0, "sea_freight": 14.0, "air_freight": 85.0, "sea_kg": 13500, "min_margin": 10.0, "fallback_vashi": 34.0, "base_dubai_aed": 3.15, "demand": 87.0, "supply": 65.0},
+    {"hsn": "07099990", "name": "Fresh Okra (Lady Finger)", "category": "Vegetables (07xx)", "temp_zone": "+7C_CHILL", "shelf_days": 4, "rodtep_kg": 1.30, "peak_months": "4,5,6,9,10,11", "india_keywords": ["ladies finger", "lady finger", "okra", "bhindi"], "dubai_keywords": ["bhendi", "bhindi", "okra", "ladies finger"], "dubai_box_kg": 4.0, "min_valid_aed_kg": 3.50, "bulk_factor": 1.0, "waste": 0.11, "extra_cost": 38.5, "sea_freight": 28.0, "air_freight": 88.0, "sea_kg": 7000, "min_margin": 18.0, "fallback_vashi": 36.0, "base_dubai_aed": 5.80, "demand": 85.0, "supply": 60.0},
+    {"hsn": "07149090", "name": "Elephant Foot Yam (Suran)", "category": "Vegetables (07xx)", "temp_zone": "+12C_HARDY", "shelf_days": 45, "rodtep_kg": 1.20, "peak_months": "1,2,7,8,10,11,12", "india_keywords": ["elephant yam", "elephant foot yam", "suran", "yam"], "dubai_keywords": ["elephant yam", "suran", "yam"], "dubai_box_kg": 9.5, "min_valid_aed_kg": 2.40, "bulk_factor": 0.85, "waste": 0.05, "extra_cost": 21.0, "sea_freight": 16.0, "air_freight": 85.0, "sea_kg": 14000, "min_margin": 10.0, "fallback_vashi": 22.0, "base_dubai_aed": 3.05, "demand": 78.0, "supply": 66.0},
+    {"hsn": "07096010", "name": "Green Chillies (G4)", "category": "Vegetables (07xx)", "temp_zone": "+7C_CHILL", "shelf_days": 10, "rodtep_kg": 1.30, "peak_months": "4,5,6,7,11,12", "india_keywords": ["green chilli", "chilli"], "dubai_keywords": ["green chilli", "chilli", "mirchi"], "dubai_box_kg": 3.8, "min_valid_aed_kg": 4.00, "bulk_factor": 0.85, "waste": 0.08, "extra_cost": 36.0, "sea_freight": 26.0, "air_freight": 88.0, "sea_kg": 7500, "min_margin": 16.0, "fallback_vashi": 68.0, "base_dubai_aed": 6.58, "demand": 89.0, "supply": 57.0},
+    {"hsn": "08045021", "name": "Alphonso Mango (Hapus)", "category": "Fruits & Coconut (08xx)", "temp_zone": "+12C_HARDY", "shelf_days": 18, "rodtep_kg": 1.90, "peak_months": "3,4,5,6", "india_keywords": ["alphonso", "hapus"], "dubai_keywords": ["alphonso", "hapus"], "dubai_box_kg": 3.0, "min_valid_aed_kg": 9.00, "bulk_factor": 0.85, "waste": 0.08, "extra_cost": 45.0, "sea_freight": 30.0, "air_freight": 92.0, "sea_kg": 9000, "min_margin": 25.0, "fallback_vashi": 160.0, "base_dubai_aed": 14.00, "demand": 92.0, "supply": 55.0},
+    {"hsn": "08045026", "name": "Kesar Mango (Gujarat)", "category": "Fruits & Coconut (08xx)", "temp_zone": "+12C_HARDY", "shelf_days": 20, "rodtep_kg": 1.90, "peak_months": "4,5,6,7", "india_keywords": ["kesar", "mango"], "dubai_keywords": ["kesar", "mango"], "dubai_box_kg": 3.5, "min_valid_aed_kg": 6.50, "bulk_factor": 0.85, "waste": 0.07, "extra_cost": 42.0, "sea_freight": 28.0, "air_freight": 90.0, "sea_kg": 10000, "min_margin": 20.0, "fallback_vashi": 95.0, "base_dubai_aed": 9.50, "demand": 90.0, "supply": 60.0},
+    {"hsn": "08045023", "name": "Banganapalli / Badami Mango", "category": "Fruits & Coconut (08xx)", "temp_zone": "+12C_HARDY", "shelf_days": 22, "rodtep_kg": 1.90, "peak_months": "4,5,6,7", "india_keywords": ["banganapalli", "badami", "safeda"], "dubai_keywords": ["badami", "banganapalli", "mango"], "dubai_box_kg": 4.0, "min_valid_aed_kg": 4.50, "bulk_factor": 0.85, "waste": 0.06, "extra_cost": 38.0, "sea_freight": 26.0, "air_freight": 88.0, "sea_kg": 11000, "min_margin": 16.0, "fallback_vashi": 65.0, "base_dubai_aed": 6.50, "demand": 82.0, "supply": 66.0},
+    {"hsn": "08109010", "name": "Fresh Pomegranate (Bhagwa)", "category": "Fruits & Coconut (08xx)", "temp_zone": "+7C_CHILL", "shelf_days": 40, "rodtep_kg": 2.20, "peak_months": "1,2,3,8,9,10,11,12", "india_keywords": ["pomegranate", "anar", "bhagwa"], "dubai_keywords": ["pomegranate", "anar"], "dubai_box_kg": 3.5, "min_valid_aed_kg": 5.50, "bulk_factor": 0.80, "waste": 0.06, "extra_cost": 36.0, "sea_freight": 26.0, "air_freight": 90.0, "sea_kg": 11000, "min_margin": 18.0, "fallback_vashi": 105.0, "base_dubai_aed": 8.50, "demand": 89.0, "supply": 61.0},
+    {"hsn": "08011910", "name": "Fresh Semi-Husked Coconut", "category": "Fruits & Coconut (08xx)", "temp_zone": "+12C_HARDY", "shelf_days": 60, "rodtep_kg": 1.32, "peak_months": "1,2,3,4,5,6,7,8,9,10,11,12", "india_keywords": ["coconut", "nariyal"], "dubai_keywords": ["coconut"], "dubai_box_kg": 13.0, "min_valid_aed_kg": 2.40, "bulk_factor": 0.85, "waste": 0.02, "extra_cost": 14.0, "sea_freight": 14.0, "air_freight": 85.0, "sea_kg": 13500, "min_margin": 10.0, "fallback_vashi": 34.0, "base_dubai_aed": 3.15, "demand": 87.0, "supply": 65.0},
+    {"hsn": "09093129", "name": "Unjha Cumin Seeds (Jeera)", "category": "Spices (09xx)", "temp_zone": "DRY_SPICE", "shelf_days": 365, "rodtep_kg": 3.10, "peak_months": "3,4,5,9,10,11,12", "india_keywords": ["cumin", "jeera"], "dubai_keywords": ["cumin", "jeera"], "dubai_box_kg": 25.0, "min_valid_aed_kg": 8.00, "bulk_factor": 1.0, "waste": 0.01, "extra_cost": 18.0, "sea_freight": 12.0, "air_freight": 85.0, "sea_kg": 15000, "min_margin": 25.0, "fallback_vashi": 245.0, "base_dubai_aed": 12.50, "demand": 88.0, "supply": 64.0},
+    {"hsn": "09103020", "name": "Turmeric Fingers (Salem/Sangli)", "category": "Spices (09xx)", "temp_zone": "DRY_SPICE", "shelf_days": 365, "rodtep_kg": 2.10, "peak_months": "2,3,4,5,10,11,12", "india_keywords": ["turmeric", "haldi"], "dubai_keywords": ["turmeric", "haldi"], "dubai_box_kg": 25.0, "min_valid_aed_kg": 5.00, "bulk_factor": 1.0, "waste": 0.01, "extra_cost": 16.0, "sea_freight": 12.0, "air_freight": 85.0, "sea_kg": 16000, "min_margin": 20.0, "fallback_vashi": 145.0, "base_dubai_aed": 8.20, "demand": 85.0, "supply": 65.0},
+    {"hsn": "09042110", "name": "Dry Red Chilli (Guntur/Byadgi)", "category": "Spices (09xx)", "temp_zone": "DRY_SPICE", "shelf_days": 270, "rodtep_kg": 2.40, "peak_months": "1,2,3,4,10,11,12", "india_keywords": ["dry chilli", "red chilli"], "dubai_keywords": ["red chilli", "dry chilli"], "dubai_box_kg": 15.0, "min_valid_aed_kg": 6.00, "bulk_factor": 1.0, "waste": 0.02, "extra_cost": 20.0, "sea_freight": 15.0, "air_freight": 85.0, "sea_kg": 10000, "min_margin": 22.0, "fallback_vashi": 175.0, "base_dubai_aed": 9.80, "demand": 86.0, "supply": 62.0},
 ]
 
 def get_db():
@@ -34,12 +38,30 @@ def init_db(conn):
     c = conn.cursor()
     c.execute("""CREATE TABLE IF NOT EXISTS products (
         hsn TEXT PRIMARY KEY, name TEXT, waste REAL, extra_cost REAL,
-        sea_freight REAL, air_freight REAL, sea_kg INTEGER, min_margin REAL, base_dubai_aed REAL
+        sea_freight REAL, air_freight REAL, sea_kg INTEGER, min_margin REAL,
+        base_dubai_aed REAL, category TEXT, peak_months TEXT,
+        temp_zone TEXT, shelf_days INTEGER, rodtep_kg REAL
     )""")
+    cols = [r[1] for r in c.execute("PRAGMA table_info(products)").fetchall()]
+    for col_name, col_def in [
+        ("category", "TEXT DEFAULT 'Vegetables (07xx)'"),
+        ("peak_months", "TEXT DEFAULT '1,2,3,4,5,6,7,8,9,10,11,12'"),
+        ("temp_zone", "TEXT DEFAULT '+12C_HARDY'"),
+        ("shelf_days", "INTEGER DEFAULT 15"),
+        ("rodtep_kg", "REAL DEFAULT 1.20")
+    ]:
+        if col_name not in cols:
+            c.execute(f"ALTER TABLE products ADD COLUMN {col_name} {col_def}")
+
     c.execute("""CREATE TABLE IF NOT EXISTS latest_state (
         hsn TEXT PRIMARY KEY, vashi_inr REAL, dubai_aed REAL,
-        demand_idx REAL, supply_idx REAL, source_note TEXT, updated_at TEXT
+        demand_idx REAL, supply_idx REAL, rival_containers INTEGER,
+        source_note TEXT, updated_at TEXT
     )""")
+    l_cols = [r[1] for r in c.execute("PRAGMA table_info(latest_state)").fetchall()]
+    if "rival_containers" not in l_cols:
+        c.execute("ALTER TABLE latest_state ADD COLUMN rival_containers INTEGER DEFAULT 0")
+
     c.execute("""CREATE TABLE IF NOT EXISTS price_history (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         ts TEXT, hsn TEXT, vashi_inr REAL, dubai_aed REAL,
@@ -52,17 +74,31 @@ def init_db(conn):
         lane TEXT PRIMARY KEY, vessel_name TEXT, eta_days REAL,
         delay_hours INTEGER, reefers_est INTEGER, status TEXT, updated_at TEXT
     )""")
+    c.execute("""CREATE TABLE IF NOT EXISTS shipments (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        shipment_ref TEXT, container_no TEXT, mode TEXT, hsn TEXT, commodity TEXT,
+        total_kg REAL, total_packs INTEGER, etd TEXT, eta TEXT,
+        status TEXT, sold_packs INTEGER, unsold_packs INTEGER,
+        invested_inr REAL, realized_aed REAL, notes TEXT
+    )""")
 
     now = datetime.now().isoformat()
     for p in HSN_PRODUCTS:
-        c.execute("INSERT OR IGNORE INTO products VALUES (?,?,?,?,?,?,?,?,?)",
-                  (p["hsn"], p["name"], p["waste"], p["extra_cost"], p["sea_freight"], p["air_freight"], p["sea_kg"], p["min_margin"], p["base_dubai_aed"]))
-        c.execute("INSERT OR IGNORE INTO latest_state VALUES (?,?,?,?,?,?,?)",
-                  (p["hsn"], p["fallback_vashi"], p["base_dubai_aed"], p["demand"], p["supply"], "Cloud Auto-Init", now))
+        c.execute("""INSERT OR IGNORE INTO products
+                     (hsn, name, waste, extra_cost, sea_freight, air_freight, sea_kg, min_margin, base_dubai_aed, category, peak_months, temp_zone, shelf_days, rodtep_kg)
+                     VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                  (p["hsn"], p["name"], p["waste"], p["extra_cost"], p["sea_freight"], p["air_freight"],
+                   p["sea_kg"], p["min_margin"], p["base_dubai_aed"], p["category"], p["peak_months"],
+                   p["temp_zone"], p["shelf_days"], p["rodtep_kg"]))
+        c.execute("""UPDATE products SET category=?, peak_months=?, temp_zone=?, shelf_days=?, rodtep_kg=?, min_margin=?, base_dubai_aed=? WHERE hsn=?""",
+                  (p["category"], p["peak_months"], p["temp_zone"], p["shelf_days"], p["rodtep_kg"], p["min_margin"], p["base_dubai_aed"], p["hsn"]))
+        c.execute("""INSERT OR IGNORE INTO latest_state (hsn, vashi_inr, dubai_aed, demand_idx, supply_idx, rival_containers, source_note, updated_at)
+                     VALUES (?,?,?,?,?,?,?,?)""",
+                  (p["hsn"], p["fallback_vashi"], p["base_dubai_aed"], p["demand"], p["supply"], 0, "Auto-Init", now))
 
     c.execute("INSERT OR IGNORE INTO fx_state VALUES (?,?,?)", ("AED_INR", 25.32, now))
     c.execute("INSERT OR IGNORE INTO vessel_state VALUES (?,?,?,?,?,?,?)",
-              ("INNSA-AEJEA", "JNPT-Jebel Ali Express", 3.8, 4, 20, "NORMAL", now))
+              ("INNSA-AEJEA", "JNPT-Jebel Ali Express", 3.8, 4, 18, "NORMAL", now))
     conn.commit()
 
 def fetch_live_fx(conn) -> float:
@@ -188,7 +224,7 @@ def sync_all_rates():
         adj_raw = vashi_inr / (1.0 - p["waste"])
         sea_landed = adj_raw + p["extra_cost"] + p["sea_freight"]
         air_landed = adj_raw + p["extra_cost"] + p["air_freight"]
-        realized = (dubai_aed * surge) * aed_inr
+        realized = ((dubai_aed * surge) * aed_inr) + p["rodtep_kg"]
         sea_m = round(realized - sea_landed, 2)
         air_m = round(realized - air_landed, 2)
         tension = round(((p["demand"] - p["supply"]) / max(p["supply"], 1.0)) + (delay_hrs / 48.0), 2)
